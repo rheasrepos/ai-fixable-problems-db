@@ -9,6 +9,7 @@ Raw notes from the 2026-11-16 research on which open AI tools are used and which
 | `climate_food.md` | dangerous climate conditions, food waste |
 | `shelter_wage_language.md` | shelter scarcity, living wage, languages (about 45 rows) |
 | `evidence_and_trackers.md` | measured non-use rates, existing trackers, proposed status tiers |
+| `funding_needs_2026-12-16.md` | sourced funding-need notes behind the 33 interventions added on 2026-12-16 |
 
 Every claim in the notes carries a label: **verified** (read in a fetched page or cloned repo), **snippet only**,
 or **UNVERIFIED** (background knowledge, a lead and not a fact). Do not promote an UNVERIFIED line into

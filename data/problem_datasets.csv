@@ -76,3 +76,16 @@ forest-and-species-loss,hansen-global-forest-change,Train and test models that d
 forest-and-species-loss,gbif,Model species ranges and spot where records are thin.
 tracking-aid-and-the-goals,un-sdg-global-database,Baseline for every goal: see which indicators are on track and where data is missing.
 tracking-aid-and-the-goals,iati-datastore,Follow the money: link what was funded to the goal it was meant to serve.
+tracking-aid-and-the-goals,oecd-crs,"Activity-level record of who gives aid, to whom and for what, to match against need."
+tracking-aid-and-the-goals,aiddata-gcdf-3,Covers Chinese official finance that OECD reporting leaves out.
+ai-black-box,mib-bench,Shared benchmark for comparing circuit and causal-variable localization methods.
+ai-infrastructure,ai-energy-score-leaderboard,Measured inference energy per model and task.
+overconsumption,open-repair-data,What breaks and what gets fixed at community repair events.
+gender-gaps,global-findex,Gender gaps in account ownership and borrowing by country.
+extreme-poverty,global-findex,Financial access of poor and rural adults by country.
+gender-gaps,wb-women-business-law,Legal barriers to women's economic opportunity by country over time.
+children-not-learning,wb-harmonized-learning-outcomes,Comparable test scores across countries to see where children are not learning.
+hunger-and-food-insecurity,farmerchat-queries-large,Real farmer questions and AI answers to study what advice farmers need.
+unsafe-water-and-sanitation,wpdx,Which rural water points work and which need repair.
+energy-access-and-clean-power,ocf-uk-pv,Ground truth to train and test solar generation forecasts.
+shelter-scarcity,ssa-informal-settlements-blocks,Block-level street access to locate informal settlements.
