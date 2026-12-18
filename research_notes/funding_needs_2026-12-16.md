@@ -39,6 +39,13 @@ Figures are "Funding, 2025 + 2026 YTD" from Manifund's roundup, which says its p
 - **Epoch AI** (`epoch-ai`, `ai-infrastructure`): about $86M for 2025 through 2026 (verified). The post's forecasting section says the authors don't necessarily think any of these groups need more funding (verified). This replaces the 2026-12-16 draft's "relies primarily on donors" framing as a sign of need: it is donor-funded but not short of money (inferred). Support stays Reach out.
 - **AI Futures Project** (not in `interventions.csv`): about $5.4M for 2025 through 2026 (verified). The post says it can probably get what it needs through Lightcone Commons and the Survival and Flourishing Fund, and one author suggests non-Coefficient-Giving donors consider it (verified). Low to moderate need (inferred).
 
+### Update 2026-12-18: four groups from the daily search
+
+- **openwashdata** (`unsafe-water-and-sanitation`): Dec 9, 2026 newsletter says it "was built with Swiss funding for open research data, and that funding has ended" and asks WASH funders to support publishing grantees' data, course places, or the tools and team; no amount (verified) source: https://buttondown.com/openwashdata/archive/openwashdata-news-25-partners-2027/. Its site credits the ETH Board's Open Research Data Program and Global Health Engineering, ETH Zurich (verified) https://openwashdata.org. Strongest current ask in this update (inferred).
+- **Safecity** (Red Dot Foundation Global; `gender-gaps`): Every.org fundraiser "Youth Safety Champions Fellowship" shows $0 raised of $500,000 for 100 fellows; page gives no dates, so it may be stale (verified) source: https://www.every.org/rdfg/f/youth-safety-champions. 501(c)(3); donate page https://reddotfoundation.org/donate (verified).
+- **Wadhwani AI** (`hunger-and-food-insecurity`): Gates Foundation committed $500,000 over 22 months in Nov 2025 to adapt its AI tools for health, education and agriculture in Africa (verified) source: https://www.gatesfoundation.org/about/committed-grants/2025/12/inv-096813. No public donation ask found. Low to moderate need (inferred).
+- **Schmidt Sciences VIEW** (`unsafe-water-and-sanitation`, for contrast): $33M over five years for the Virtual Institute for Earth's Water; data openness not stated (verified) source: https://www.imperial.ac.uk/news/articles/engineering/civil-engineering/2026/bridging-water-data-gaps-new-project-unites-global-scientists-and-local-communities/
+
 ## Others in the draft
 
 - **Impact Counter aid-cut trackers** (Impact Counter (Brooke Nichols and colleagues); `tracking-aid-and-the-goals`): Inferred: no funding source named and no donate link. https://www.bu.edu/articles/2025/mathematician-tracks-deaths-from-usaid-medicaid-cuts
