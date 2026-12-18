@@ -31,6 +31,14 @@ Context: AI safety money grew fast in 2026 (Manifund, Aug 2026, says Timaeus, Ap
 - **AI Energy Score ratings** (Hugging Face with Salesforce and Cohere; `ai-infrastructure`): Low (inferred): backed by large companies; no funding statement.
 - **Climate Change AI Innovation Grants** (Climate Change AI; `dangerous-climate-conditions`): 2026 round drew 400+ proposals from 78 countries and funded 12 (about 3%) (verified) source: https://www.climatechange.ai/press_releases/2026-04-29/release. Sponsorship page seeks core support to scale its activities and staff (verified) source: https://www.climatechange.ai/sponsorships. Large unmet demand for AI-for-climate grants (inferred). Funders: Quadrature Climate Foundation, Google DeepMind, Global Methane Hub; fiscally sponsored by Future Earth Canada Hub. Grants require open datasets and code.
 
+### Update 2026-12-18: Manifund's Big Nonprofits Post (Dec 15, 2026)
+
+Figures are "Funding, 2025 + 2026 YTD" from Manifund's roundup, which says its past-funding numbers come from Trace and are probably incomplete (verified) source: https://www.lesswrong.com/posts/t7WcapHR6rpnjpw4C/manifund-s-big-nonprofits-post-2026. None of the three has an open funding ask in the post (verified).
+
+- **METR** (`ai-infrastructure`, see the AI progress repo's related work): about $100M for 2025 through 2026 (verified). The post notes METR takes no money from Coefficient Giving, labs or lab employees, and suggests it to large lab-unaffiliated donors (verified). Low need (inferred).
+- **Epoch AI** (`epoch-ai`, `ai-infrastructure`): about $86M for 2025 through 2026 (verified). The post's forecasting section says the authors don't necessarily think any of these groups need more funding (verified). This replaces the 2026-12-16 draft's "relies primarily on donors" framing as a sign of need: it is donor-funded but not short of money (inferred). Support stays Reach out.
+- **AI Futures Project** (not in `interventions.csv`): about $5.4M for 2025 through 2026 (verified). The post says it can probably get what it needs through Lightcone Commons and the Survival and Flourishing Fund, and one author suggests non-Coefficient-Giving donors consider it (verified). Low to moderate need (inferred).
+
 ## Others in the draft
 
 - **Impact Counter aid-cut trackers** (Impact Counter (Brooke Nichols and colleagues); `tracking-aid-and-the-goals`): Inferred: no funding source named and no donate link. https://www.bu.edu/articles/2025/mathematician-tracks-deaths-from-usaid-medicaid-cuts
