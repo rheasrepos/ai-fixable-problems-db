@@ -1,8 +1,8 @@
 #!/bin/bash
 # Double-click: rebuild build/problems.json and copy it into the raddotcom site,
 # so rheamad.vercel.app/ai-problems shows the current database.
-# raddotcom lives at ~/code/raddotcom; set RADDOTCOM to point elsewhere.
-RAD="${RADDOTCOM:-$HOME/code/raddotcom}"
+# raddotcom is expected beside this repo (e.g. Desktop/GitHub/raddotcom); set RADDOTCOM to point elsewhere.
+RAD="${RADDOTCOM:-$(cd "$(dirname "$0")/.." && pwd)/raddotcom}"
 cd "$(dirname "$0")" || exit 1
 if [ ! -d "$RAD/static" ]; then echo "Can't find raddotcom at $RAD"; exit 1; fi
 if python3 scripts/validate.py && python3 scripts/export_json.py \
