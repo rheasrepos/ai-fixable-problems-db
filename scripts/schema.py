@@ -92,6 +92,7 @@ TABLES = {
             ("work_id",    "slug", True,  None),
             ("problem_id", "slug", True,  None),
             ("title",      "str",  True,  None),
+            ("description", "str",  True,  None),  # one plain sentence: what this is, for someone who has never heard of it
             ("url",        "url",  True,  None),
             ("kind",       "enum", True,  {"paper", "project", "product", "policy"}),
             ("year",       "int",  False, None),
@@ -105,6 +106,7 @@ TABLES = {
             ("intervention_id", "slug", True,  None),
             ("problem_id",      "slug", True,  None),
             ("name",            "str",  True,  None),
+            ("description",     "str",  True,  None),  # one plain sentence: what this is, for someone who has never heard of it
             ("organization",    "str",  False, None),
             ("org_type",        "enum", False, {"nonprofit", "company", "government", "multilateral", "research", "community"}),  # who runs it; blank = not confirmed
             ("uses_ai",         "enum", False, {"yes", "no", "unclear"}),  # does the effort itself use AI or machine learning (separate from kind); drafted by Claude, check it
